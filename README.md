@@ -252,4 +252,4 @@ FREQUENCY = 1/58ms = 0.017mhz = 17hz
 
 
 ## Result :
-A PWM Signal is generated using the following frequency and various duty cycles are simulated 
+A PWM Signal is generated using the following frequency and various duty cycles are simulated.
